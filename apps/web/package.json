@@ -14,19 +14,19 @@
     "fonts": "node fonts/subset.ts"
   },
   "dependencies": {
-    "@astrojs/react": "7.0.0",
-    "@astrojs/sitemap": "3.7.4",
+    "@astrojs/react": "7.1.9",
+    "@astrojs/sitemap": "3.7.7",
     "@mochifile/i18n": "workspace:*",
     "@mochifile/tool-kit": "workspace:*",
     "@mochifile/ui": "workspace:*",
     "@tailwindcss/vite": "4.3.3",
-    "astro": "7.3.5",
+    "astro": "7.4.14",
     "react": "catalog:",
     "react-dom": "catalog:",
     "tailwindcss": "4.3.3"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
+    "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.13.0",
     "@fontsource-variable/figtree": "5.3.0",
     "@fontsource-variable/fredoka": "5.3.0",
